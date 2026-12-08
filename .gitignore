@@ -1,0 +1,5 @@
+torna
+*.test
+*.exe
+*.json.tmp
+.DS_Store

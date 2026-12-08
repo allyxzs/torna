@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 176" role="img" aria-labelledby="title desc">
+  <title id="title">Torna</title><desc id="desc">Uma seta de retorno verde e o nome Torna</desc>
+  <rect width="600" height="176" rx="32" fill="#121c24"/>
+  <rect x="25" y="25" width="126" height="126" rx="35" fill="#b9f76f"/>
+  <path d="M111 63a39 39 0 1 1-37-20" fill="none" stroke="#173128" stroke-width="10" stroke-linecap="round"/>
+  <path d="M61 50 72 40l14 13" fill="none" stroke="#173128" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="180" y="116" fill="#f1f8ef" font-family="Arial,sans-serif" font-size="82" font-weight="800" letter-spacing="-5">Torna</text>
+  <circle cx="430" cy="107" r="8" fill="#b9f76f"/>
+</svg>
